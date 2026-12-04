@@ -46,7 +46,7 @@ export const featuredProjects: readonly FeaturedProject[] = [
     name: "Fulcrum",
     kind: "2nd place, Adapty First Commit 2026",
     summary:
-      "A guard layer that lets an AI agent work with Adapty A/B tests without being able to call a fake winner. The agent's only write path is a TypeScript MCP server that checks every action against a policy, a sequential stopping boundary and a human approval, and logs it to a ledger.",
+      "A guard layer that lets an AI agent work with Adapty A/B tests without being able to call a fake winner. The agent's only write path is a TypeScript MCP server that checks every action against a policy, a sequential stopping boundary and a human approval, and logs it to a ledger. It placed one point behind the winners, and the jury rated its AI-native engineering highest of all teams.",
     stack: ["TypeScript", "MCP", "AI agents", "Testing"],
     links: [
       { kind: "source", href: "https://github.com/djolex999/fulcrum" },
@@ -58,7 +58,7 @@ export const featuredProjects: readonly FeaturedProject[] = [
     name: "vir",
     kind: "open source · npm",
     summary:
-      "Turns Claude Code and Codex session transcripts into a local, plain-markdown knowledge base and serves it back to the agent mid-session over MCP, so past decisions get consulted instead of rediscovered. Listed on awesome-claude-code, with 1,400+ tests, 70+ npm releases and an Obsidian plugin in the community directory with 180+ downloads.",
+      "Turns Claude Code and Codex session transcripts into a local, plain-markdown knowledge base and serves it back to the agent mid-session over MCP, so past decisions get consulted instead of rediscovered. Listed on awesome-claude-code, with 1,500+ tests, 75+ npm releases and an Obsidian plugin in the community directory with 180+ downloads.",
     hardPart:
       "Keeping signal above noise without burning money. Of 1,386 transcripts on my machine, only 410 were worth a note. A heuristic pre-filter runs before any LLM call, Haiku classifies and drops anything at or below 0.6 confidence, and only survivors reach the expensive distill step, routed to Haiku or Sonnet by category and size. Stripping tool output cut one 517-call session from about 217k to 95k input tokens. Its own retrieval eval later switched off a reranking default I had shipped, because it made search worse.",
     stack: ["TypeScript", "Node.js", "SQLite", "MCP", "Anthropic API", "Ollama"],
@@ -92,6 +92,14 @@ export const smallProjects: readonly SmallProject[] = [
     stack: ["React", "TypeScript", "Express", "MongoDB", "OpenAI", "Kie.ai"],
     status: "shipped",
     href: "https://growthq.rs",
+  },
+  {
+    name: "Hidden Door",
+    summary:
+      "Built with a teammate at the SheSafe regional hackathon: help for women whose phone is monitored, hidden inside an ordinary recipe site. A secret tap opens an anonymous counselor chat that looks like recipe comments, with no cookies, no browser storage and nothing kept that identifies her.",
+    stack: ["Django", "DRF", "PostgreSQL", "React"],
+    status: "experiment",
+    href: "https://github.com/djolex999/hiddendoor",
   },
   {
     name: "sterija",
