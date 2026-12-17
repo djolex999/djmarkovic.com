@@ -20,4 +20,4 @@ After all of that, nobody had run the app once.
 
 The first real test was on 22 November. Claude ran the app through computer use while I talked. All six steps passed. It also found what five reviews hadn't: Whisper repeated one sentence about 50 times, and wrote lines on a track that was silent.
 
-Next is a real call with someone else on it.
+Since then I have used it on a lot of real calls.
