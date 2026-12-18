@@ -23,10 +23,15 @@ const { posts } = Astro.props;
 
 <style>
   .posts li {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: auto 1fr;
     align-items: baseline;
     gap: 2px 20px;
+  }
+
+  .posts a {
+    min-width: 0;
+    overflow-wrap: anywhere;
   }
 
   .posts li + li {
@@ -34,10 +39,10 @@ const { posts } = Astro.props;
   }
 
   .date {
-    flex: none;
     font-family: var(--font-mono);
     font-size: 0.8rem;
     color: var(--muted);
     font-variant-numeric: tabular-nums;
+    white-space: nowrap;
   }
 </style>
