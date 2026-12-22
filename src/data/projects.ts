@@ -60,7 +60,7 @@ export const featuredProjects: readonly FeaturedProject[] = [
     summary:
       "Turns Claude Code and Codex session transcripts into a local, plain-markdown knowledge base and serves it back to the agent mid-session over MCP, so past decisions get consulted instead of rediscovered. Listed on awesome-claude-code, with 1,500+ tests, 75+ npm releases and an Obsidian plugin in the community directory with 180+ downloads.",
     hardPart:
-      "Keeping signal above noise without burning money. Of 1,386 transcripts on my machine, only 410 were worth a note. A heuristic pre-filter runs before any LLM call, Haiku classifies and drops anything at or below 0.6 confidence, and only survivors reach the expensive distill step, routed to Haiku or Sonnet by category and size. Stripping tool output cut one 517-call session from about 217k to 95k input tokens. Its own retrieval eval later switched off a reranking default I had shipped, because it made search worse.",
+      "Keeping signal above noise without burning money. Most transcripts aren't worth a note. A heuristic pre-filter runs before any LLM call, Haiku classifies and drops anything at or below 0.6 confidence, and only survivors reach the expensive distill step, routed to Haiku or Sonnet by category and size. Stripping tool output cut one 517-call session from about 217k to 95k input tokens. Its own retrieval eval later switched off a reranking default I had shipped, because it made search worse.",
     stack: ["TypeScript", "Node.js", "SQLite", "MCP", "Anthropic API", "Ollama"],
     links: [
       { kind: "live", href: "https://virwiki.dev" },
