@@ -6,7 +6,7 @@ draft: false
 short: "If you check an A/B test every week for 15 weeks and stop the first time p < 0.05, you'll call a fake winner in more than 1 in 5 tests where nothing changed. An agent would check far more often. Fulcrum only lets it ask to stop a test past a boundary that keeps that near 5%, on the metric the test declared, and a human approves."
 ---
 
-At Adapty's First Commit hackathon I built [Fulcrum](https://github.com/djolex999/fulcrum), a guard between an AI agent and Adapty A/B tests. I wrote about the weekend in [My first hackathon](/writing/my-first-hackathon). This post is about the one thing it refuses to do.
+At Adapty's First Commit hackathon I built [Fulcrum](https://github.com/djolex999/fulcrum), a guard between an AI agent and Adapty A/B tests. I wrote about the weekend in [My first big hackathon](/writing/my-first-hackathon). This post is about the one thing it refuses to do.
 
 ## The problem is peeking
 

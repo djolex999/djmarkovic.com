@@ -3,7 +3,7 @@ title: "Mostly self-taught"
 description: "I studied computer science in North Mitrovica and learned most of what I know myself, from courses and internships."
 date: 2026-11-15
 draft: false
-short: "Studying in North Mitrovica was quiet, with few people from the industry and few chances to show yourself, so I'm mostly self-taught, and I kept building, however small. At my first hackathon I felt like an outsider, and that was a motive for me."
+short: "Studying in North Mitrovica was quiet, with few people from the industry and few chances to show yourself, so I'm mostly self-taught, and I kept building, however small. At my first big hackathon I felt like an outsider, and that was a motive for me."
 ---
 
 I've been thinking lately about where I learned what I know.
@@ -18,4 +18,4 @@ The monotony could wear down my will to work. I worked, but not as much as I'm c
 
 Still, through all of it I managed to build something, however small. I didn't stand still.
 
-This month I went to my first hackathon, Adapty's First Commit in Belgrade. I felt like an outsider there, and that was a motive for me. Our team took 2nd place. I wrote about what I built in [My first hackathon](/writing/my-first-hackathon).
+This month I went to my first big hackathon, Adapty's First Commit in Belgrade. I felt like an outsider there, and that was a motive for me. Our team took 2nd place. I wrote about what I built in [My first big hackathon](/writing/my-first-hackathon).
