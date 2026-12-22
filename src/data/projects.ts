@@ -34,7 +34,7 @@ export const featuredProjects: readonly FeaturedProject[] = [
     name: "pripremi.rs",
     kind: "live SaaS",
     summary:
-      "Lesson plans for Serbian primary school teachers, generated in about 2 minutes. I built and run all of it: generation across OpenAI and Gemini with a quality gate and failover, the API, local card payments through OTP Bank (in final testing), and distribution through teacher communities. My own eval harness picks the models on cost per valid document, and 2,700+ tests run on every change, plus a live smoke test against production.",
+      "Lesson plans for Serbian primary school teachers, generated in about 2 minutes. I built and run all of it: generation across OpenAI and Gemini with a quality gate and failover, the API, card payments through OTP Bank (live since December 2026), and distribution through teacher communities. My own eval harness picks the models on cost per valid document, and 3,000+ tests run on every change, plus a live smoke test against production.",
     hardPart:
       "Building card payments straight through a local bank, with no Stripe-style layer in between. The bank reports a payment through browser redirects and server callbacks, and the design assumes any of them can arrive late, twice or not at all. Every path settles through one exactly-once claim on the payment record, subscription writes are ordered by event time, and a job every 15 minutes settles anything the callbacks missed. Failure cases log named markers like STUCK PAYMENT and AMOUNT MISMATCH, so they're searchable instead of silent.",
     stack: ["React", "TypeScript", "Express", "MongoDB", "OpenAI", "Gemini", "OTP Bank"],
@@ -86,6 +86,22 @@ export const featuredProjects: readonly FeaturedProject[] = [
 
 export const smallProjects: readonly SmallProject[] = [
   {
+    name: "Muninn",
+    summary:
+      "Meeting notes for macOS without a bot in the call. It records my mic and the Mac's sound as separate tracks, transcribes on the machine and writes a Markdown note, summarized by Claude or a local Ollama model. I use it on my own calls.",
+    stack: ["Tauri", "Rust", "React", "whisper.cpp"],
+    status: "shipped",
+    href: "https://github.com/djolex999/muninn",
+  },
+  {
+    name: "Pentimento",
+    summary:
+      "An early open-source image editor that splits one picture into aligned, editable layers, keeps projects in the browser and shows the estimated cost of each AI run. An MCP server gives agents the same tools.",
+    stack: ["Next.js", "React", "Konva", "Gemini"],
+    status: "experiment",
+    href: "https://github.com/djolex999/pentimento",
+  },
+  {
     name: "GrowthQ",
     summary:
       "An AI content product from GrowthQ Lab, the studio I co-founded in 2025: branded social media content generated from a per-brand profile. Selected for NTP Niš Launcher (7 of 108 teams), grant-funded, and pitched to investors at Web Summit Lisbon (2025) and GITEX Europe Berlin (2026). A US-market version is in development.",
@@ -122,6 +138,14 @@ export const smallProjects: readonly SmallProject[] = [
       "A photo-culling tool I'm building for The Next Angle, a photo and video studio I invest in. An offline Python CLI scores shots on faces, sharpness, exposure and bursts and writes Lightroom ratings as XMP sidecars.",
     stack: ["Python", "OpenCV", "ONNX Runtime"],
     status: "experiment",
+  },
+  {
+    name: "puls",
+    summary:
+      "A small command-line tool that checks whether my production sites are up, fast and have a valid TLS certificate. It runs on a GitHub Actions schedule, and I built it while learning Go.",
+    stack: ["Go", "GitHub Actions"],
+    status: "shipped",
+    href: "https://github.com/djolex999/puls",
   },
   {
     name: "klin",
