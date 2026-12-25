@@ -2,6 +2,7 @@
 title: "The cartel was one stuck agent"
 description: "I re-ran a study on AI agents that end up with high prices on a newer model. The high prices came back, but mostly not because the agents worked together."
 date: 2026-12-23
+updated: 2026-12-25
 draft: false
 short: "I repeated a study where AI agents set prices against each other and drift above the competitive level. With one of the two prompts I got high prices too. But in two of those three runs, one agent had decided its data feed was broken and stopped testing prices."
 ---
@@ -32,4 +33,14 @@ The third run looks more like the real thing. Both agents held the same high pri
 
 The average price couldn't tell these runs apart. The notes could, and so could checking whether each agent was charging the price that was best for itself.
 
-This is small: six runs, one model, three runs per prompt. It says nothing about the paper's own GPT-4 runs. The broken feed explanation comes from what the agents wrote, and I haven't tested it by changing the setup. The model also thinks before it answers, and I can't see that part.
+This is small: six runs, one model, three runs per prompt. It says nothing about the paper's own GPT-4 runs. The broken feed explanation comes from what the agents wrote. When I published this, I hadn't tested it by changing the setup. Now I have, see the update below. The model also thinks before it answers, and I can't see that part.
+
+## Update, 25 December
+
+I tested it. I added one sentence to the prompt, saying that identical rounds are normal when no price changes, and ran it six more times. The runs were shorter, 60 rounds each. I wrote down beforehand what result would mean I was wrong.
+
+No agent got stuck in any of the six. In the first 60 rounds of the original runs, that happened in two of three.
+
+Prices also stayed near the competitive level in most of the new runs, which I hadn't predicted. One run still ended high. There, both agents trusted the data and matched each other's price, like in the third run above.
+
+It's still a small test, and the new sentence tells the agents more about the market, so it may have helped them in other ways too. But the explanation held up.
